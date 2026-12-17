@@ -1,4 +1,15 @@
+# Notebook checkpoints
 .ipynb_checkpoints/
+
+# Python temporary files
 __pycache__/
-*.pyc
+*.py[cod]
+
+# Local virtual environments
+.venv/
+venv/
+env/
+
+# macOS and Windows files
 .DS_Store
+Thumbs.db
